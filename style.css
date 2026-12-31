@@ -71,3 +71,32 @@ footer { background: #142C21; color: #BFD5C9; padding: 36px 0; margin-top: 40px;
   .hero h1 { font-size: 2.1rem; }
   .nav-links { display: none; }
 }
+/* === PREVIEW GALLERY & CONVERSION UPGRADE === */
+.preview-sec { padding: 12px 0 42px 0; }
+.preview-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; margin-top: 20px; }
+.preview-card {
+  background: #FFFFFF; border: 1.5px solid var(--border); border-radius: 16px;
+  overflow: hidden; box-shadow: 0 10px 28px rgba(20,50,36,0.08);
+  display: flex; flex-direction: column; cursor: zoom-in; transition: transform .15s ease;
+}
+.preview-card:hover { transform: translateY(-3px); }
+.preview-card img { width: 100%; height: auto; display: block; border-bottom: 1px solid var(--border); background: #F9FAF8; }
+.preview-cap { padding: 13px 16px; font-size: 0.9rem; font-weight: 700; color: var(--forest); display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.preview-cap span.zoom-hint { font-size: 0.78rem; color: var(--emerald); white-space: nowrap; }
+.faq-wrap { max-width: 880px; margin: 0 auto; }
+.faq-item { background: #FFFFFF; border: 1.5px solid var(--border); border-radius: 12px; padding: 18px 22px; margin-bottom: 12px; }
+.faq-item h4 { font-size: 1.02rem; color: var(--forest); margin-bottom: 6px; }
+.faq-item p { font-size: 0.93rem; color: var(--muted); }
+.upsell-banner {
+  margin-top: 26px; background: linear-gradient(135deg, #173A2B 0%, #24523E 100%);
+  color: #FFFFFF; border-radius: 18px; padding: 26px 30px;
+  display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;
+}
+.upsell-banner h3 { font-family: Georgia, serif; font-size: 1.4rem; color: var(--gold); margin-bottom: 6px; }
+.upsell-banner p { color: #D4E7DD; font-size: 0.95rem; max-width: 620px; }
+.lb-modal {
+  display: none; position: fixed; inset: 0; background: rgba(15, 27, 22, 0.88);
+  z-index: 999; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out;
+}
+.lb-modal.open { display: flex; }
+.lb-modal img { max-width: 94vw; max-height: 90vh; border-radius: 12px; box-shadow: 0 24px 60px rgba(0,0,0,0.45); background: #fff; }

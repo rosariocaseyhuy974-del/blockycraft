@@ -33,6 +33,43 @@
         </div>
       </div>
     </div></section>
+<!-- UPGRADE_START -->
+
+<section class="preview-sec">
+  <div class="wrap">
+    <span class="badge">Inside the Printable PDF</span>
+    <h2 style="font-family:Georgia,serif;font-size:1.75rem;color:var(--forest);margin-top:6px;">Real Printable Template Sheet Previews</h2>
+    <p style="color:var(--muted);margin-top:4px;">Mathematically exact glue tabs, crisp dashed fold lines &amp; clear labels — click any sheet to inspect up close. (Purchased PDF has zero watermarks.)</p>
+    <div class="preview-grid"><div class="preview-card"><img src="img/previews/bc_free_p2.png" alt="Sample Printable Sheet: Rexy T-Rex Head &amp; Body with Dashed Fold Lines" loading="lazy"><div class="preview-cap"><span>Sample Printable Sheet: Rexy T-Rex Head &amp; Body with Dashed Fold Lines</span><span class="zoom-hint">Click to zoom</span></div></div><div class="preview-card"><img src="img/previews/bc_free_p3.png" alt="Sample Printable Sheet: Tail, Legs &amp; Clear Gray Glue Zones" loading="lazy"><div class="preview-cap"><span>Sample Printable Sheet: Tail, Legs &amp; Clear Gray Glue Zones</span><span class="zoom-hint">Click to zoom</span></div></div></div>
+  </div>
+</section>
+
+
+<section class="preview-sec" style="padding-top:0;"><div class="wrap">
+  <div class="upsell-banner">
+    <div>
+      <h3>Loved Building Rexy? Unlock All 32 Models (Save 48%)</h3>
+      <p>Get Dinosaurs, Cute Animals, Robots &amp; Space, and Fantasy Knights + 4 Blank Templates + 3D Meadow Diorama in one $19 Mega Bundle.</p>
+    </div>
+    <a class="btn btn-gold" href="mega-bundle.html">See 32-Model Mega Bundle ($19) &rarr;</a>
+  </div>
+</div></section>
+
+<div class="lb-modal" id="lbModal" onclick="this.classList.remove('open')"><img id="lbImg" src="" alt="Enlarged Preview"></div>
+<script>
+document.querySelectorAll('.preview-card').forEach(function(c){
+  c.addEventListener('click', function(){
+    var img = c.querySelector('img');
+    if (img) {
+      document.getElementById('lbImg').src = img.src;
+      document.getElementById('lbModal').classList.add('open');
+    }
+  });
+});
+</script>
+
+
+<!-- UPGRADE_END -->
 <footer><div class="wrap foot-flex">
   <div>&copy; 2026&ndash;2027 BlockyCraft Studio &bull; 100% Original Printable 3D Paper Toys (US Letter PDF)</div>
   <div class="foot-links"><a href="free-trex.html">Free Sample</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
